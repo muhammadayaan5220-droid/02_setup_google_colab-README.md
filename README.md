@@ -1,4 +1,4 @@
-# ☁️ 02: Google Colab Setup for AI Agents
+# ☁️ 08: Google Colab Setup for AI Agents
 
 ### 🧠 Learning Outcomes
 * Understand the Google Colab interface (Cells, Runtime, File System).
